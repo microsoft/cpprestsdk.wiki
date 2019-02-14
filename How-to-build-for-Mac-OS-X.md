@@ -27,7 +27,7 @@ Going forward, you will want to pull from the _master_ branch, which will always
 ```
 mkdir build.debug
 cd build.debug
-cmake ../Release -DCMAKE_BUILD_TYPE=Debug
+cmake -G Ninja ../Release -DCMAKE_BUILD_TYPE=Debug
 ninja
 ```
 

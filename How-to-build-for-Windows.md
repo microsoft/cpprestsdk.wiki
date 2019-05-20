@@ -18,7 +18,7 @@ We recommend using CMake and [Vcpkg](https://github.com/microsoft/vcpkg) to buil
 
 First, install the dependencies for the platform you are interested in:
 ```bash
-vcpkg install --triplet x64-windows boost-system zlib openssl boost-date-time boost-regex websocketpp
+vcpkg install --triplet x64-windows zlib openssl boost-system boost-date-time boost-regex boost-interprocess websocketpp brotli
 ```
 Then, configure CMake against the `Release\CMakeLists.txt` file in the normal way while following the vcpkg instructions (Note: If you use the `cmake-gui.exe` tool, make sure to select the "Cross-compiling" option and choose the Vcpkg toolchain):
 ```

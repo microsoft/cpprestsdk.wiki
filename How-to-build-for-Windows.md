@@ -24,7 +24,7 @@ Then, configure CMake against the `Release\CMakeLists.txt` file in the normal wa
 ```
 cpprestsdk> mkdir build.x64v141
 cpprestsdk> cd build.x64v141
-cpprestsdk/build.x64v141> cmake ../Release -A x64 -DCMAKE_TOOLCHAIN_FILE=/path/to/vcpkg/scripts/buildsystems/vcpkg.cmake
+cpprestsdk/build.x64v141> cmake ../Release -A x64 -DCMAKE_TOOLCHAIN_FILE=/REPLACE_THIS_WITH_PATH_TO/vcpkg/scripts/buildsystems/vcpkg.cmake
 ```
 
 You can either run `cmake --build . --config Release` or open the generated solution file in Visual Studio. The built binaries will be in `Binaries\Release` or `Binaries\Debug` depending on the configuration you build with.
